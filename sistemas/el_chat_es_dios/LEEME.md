@@ -15,16 +15,26 @@ Cada 24 XP recibes tantas unidades como niveles tengas, hasta cinco. Empiezas en
 
 Se cuentan estadísticas de rotura y bajas atribuidas al jugador, hasta 12 XP por segundo de juego. No distinguen bloques colocados ni madurez del cultivo. Las cosechas automáticas sin rotura del jugador no cuentan. Las acciones del segundo del cambio se liquidan con el oficio anterior.
 
+## Élitras de Julito_0328
+
+Cada jugador recibe un par una sola vez al conectarse o en el primer pulso tras instalar el sistema. Con el inventario lleno, deja un hueco y espera un segundo. Equípalas en el pecho y pulsa salto en plena caída para planear. Tienen desgaste normal y no incluyen cohetes.
+
+Cada cinco bonus de cualquier oficio desbloqueas un recambio. Usa `/trigger ecd_alas` para consultar el progreso o recibirlo si ya está listo y has perdido o roto las élitras. Deja un hueco y repite el comando si no caben. Las rotas se conservan. Se comprueban el pecho, la mano secundaria, la barra rápida y el inventario principal. Las guardadas en contenedores no cuentan. Solo se guarda un recambio y el progreso vuelve a cero al recibirlo.
+
 ## Funciones en ecd
 
 - `cargar` crea objetivos sin borrar puntuaciones y programa el primer pulso al cargar.
 - `pulso` procesa a cada jugador conectado y se programa de nuevo a los 20 ticks.
 - `inicio` prepara los cuatro perfiles y enseña los comandos una vez.
-- `jugador` ordena el recuento, las solicitudes y la reactivación de ambos triggers.
+- `jugador` ordena el recuento, las solicitudes y la reactivación de los tres triggers y la entrega inicial de élitras.
 - `contar` suma las estadísticas del oficio activo y vacía todos los contadores de actividad. Contiene la lista exacta de bloques y criaturas.
 - `ganar` aplica los pesos y el límite, suma XP, comprueba ascensos y bonus y guarda el perfil.
 - `elegir` recupera el perfil seleccionado y muestra su ficha.
 - `meta` fija el coste del próximo nivel según el nivel actual.
 - `ficha` muestra el progreso o la ayuda inicial.
 - `subir` descuenta la meta, aumenta el nivel, actualiza el coste y anuncia el ascenso con su posible esmeralda.
-- `bonus` descuenta 24 puntos del contador de bonus y entrega los materiales.
+- `bonus` descuenta 24 puntos del contador de bonus y entrega los materiales y suma un bonus para el recambio si hay progreso pendiente.
+- `entregar` busca un hueco libre y avisa si falta espacio. El valor -1 de ecd_vale indica entrega inicial pendiente con aviso enviado.
+- `alas` entrega un par sin cambiar el equipo, reinicia el contador y explica el planeo y el recambio.
+- `vale` pasa el contador de 5 a 6 para marcar el recambio disponible y avisar una sola vez.
+- `recuperar` muestra el avance o solicita la entrega si hay un recambio disponible y no se llevan élitras utilizables.

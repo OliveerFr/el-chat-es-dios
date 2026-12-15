@@ -19,3 +19,5 @@ execute if score @s ecd_activo matches 4 run execute if score @s ecd_nv matches 
 execute if score @s ecd_activo matches 4 run execute if score @s ecd_nv matches 3 run give @s minecraft:arrow 3
 execute if score @s ecd_activo matches 4 run execute if score @s ecd_nv matches 4 run give @s minecraft:arrow 4
 execute if score @s ecd_activo matches 4 run execute if score @s ecd_nv matches 5.. run give @s minecraft:arrow 5
+execute if score @s ecd_vale matches 0..4 run scoreboard players add @s ecd_vale 1
+execute if score @s ecd_vale matches 5 run function ecd:vale

@@ -9,3 +9,7 @@ scoreboard players set @s ecd_oficio 0
 scoreboard players enable @s ecd_oficio
 scoreboard players set @s ecd_nivel 0
 scoreboard players enable @s ecd_nivel
+execute unless score @s ecd_vale matches 0.. unless entity @s[nbt={Health:0.0f}] run function ecd:entregar
+execute if score @s ecd_alas matches 1.. if score @s ecd_vale matches 0.. unless entity @s[nbt={Health:0.0f}] run function ecd:recuperar
+scoreboard players set @s ecd_alas 0
+scoreboard players enable @s ecd_alas

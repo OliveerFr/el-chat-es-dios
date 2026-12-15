@@ -1,3 +1,5 @@
+scoreboard objectives add ecd_alas trigger
+scoreboard objectives add ecd_vale dummy
 scoreboard objectives add ecd_activo dummy
 scoreboard objectives add ecd_xp dummy
 scoreboard objectives add ecd_nv dummy

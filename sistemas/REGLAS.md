@@ -14,6 +14,9 @@ Cambiar este archivo cambia cómo trabaja Luma en el mundo, sin tocar código.
 - Una o dos palabras, en minúscula, sin tildes obligatorias (se aceptan con o sin tilde).
 - Se declaran en `comandos.json`; `!ayuda` los lista solo. Cada comando lleva una ayuda corta (≤ 80 letras).
 - Nunca pedir que alguien escriba `/trigger` o un número: eso es por dentro.
+- **Lo más directo gana** (OliveerF, 15 dic): el comando es la cosa misma. Mejor `!minero` que `!trabajo minero`, y
+  nunca `!trabajo 1`. Si un jugador adivinaría el comando sin leer la ayuda, está bien hecho.
+- Esto se aplica a lo NUEVO y cuando pidan mejorar un sistema concreto; no reescribas sistemas que nadie pidió tocar.
 
 ## Mensajes
 

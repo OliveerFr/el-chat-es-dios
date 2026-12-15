@@ -1,0 +1,25 @@
+[
+  {
+    "nombre": "invocar_mob",
+    "descripcion": "Invoca un mob permitido en las coordenadas indicadas.",
+    "parametros": {
+      "mob": {
+        "tipo": "opcion",
+        "opciones": [
+          "minecraft:zombie",
+          "minecraft:skeleton",
+          "minecraft:creeper",
+          "minecraft:spider"
+        ]
+      }
+    },
+    "comandos": [
+      "summon {mob} {x} {y} {z}"
+    ],
+    "prueba": {
+      "mob": "minecraft:zombie"
+    },
+    "quien": "público",
+    "creada": "2026-12-15T17:36:19.4459487-05:00"
+  }
+]

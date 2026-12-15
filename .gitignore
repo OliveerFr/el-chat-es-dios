@@ -57,3 +57,7 @@ plugins/OnmiProtection/claims.yml
 plugins/.paper-remapped/
 plugins/bStats/
 plugins-desactivados/
+plugins/WorldEdit/.archive-unpack/
+plugins/spark/
+plugins/Essentials/items.json
+plugins/CoreProtect/language.yml

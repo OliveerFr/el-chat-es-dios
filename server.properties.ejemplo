@@ -28,3 +28,4 @@ log-ips=true
 enforce-whitelist=false
 max-world-size=29999984
 player-idle-timeout=0
+allow-nether=false

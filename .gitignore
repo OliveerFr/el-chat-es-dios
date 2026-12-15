@@ -1,0 +1,58 @@
+# EL CHAT ES DIOS — solo se guarda la configuración. Ni mundos, ni binarios, ni datos, ni claves.
+
+# Clave de RCON: server.properties NO se sube. Se guarda server.properties.ejemplo (sin la clave).
+server.properties
+*.key
+.env
+
+# Mundos y lo que genera el juego al correr
+/world/
+/world_nether/
+/world_the_end/
+/world*/
+/logs/
+/crash-reports/
+/cache/
+/libraries/
+/versions/
+/debug/
+/config/paper-*.yml.old
+usercache.json
+banned-*.json
+version_history.json
+.console_history
+help.yml
+permissions.yml
+commands.yml
+
+# Binarios (la lista con versiones está en plugins.txt; se copian de la network)
+*.jar
+*.zip
+
+# Datos de plugins (bases de datos, registros, cachés)
+*.db
+*.db-journal
+*.sqlite
+*.h2.db
+*.mv.db
+*.log
+*.gz
+plugins/*/data/
+plugins/*/logs/
+plugins/*/players/
+plugins/*/userdata/
+plugins/*/libs/
+plugins/*/libraries/
+plugins/*/translations/
+plugins/*/stats.yml
+plugins/LuckPerms/libs/
+plugins/LuckPerms/*-storage/
+plugins/WorldGuard/cache/
+plugins/WorldGuard/worlds/*/regions.yml.bak
+plugins/CoreProtect/*.db
+plugins/Essentials/userdata/
+plugins/Essentials/usermap.csv
+plugins/Essentials/backup/
+plugins/OnmiProtection/claims.yml
+plugins/.paper-remapped/
+plugins/bStats/

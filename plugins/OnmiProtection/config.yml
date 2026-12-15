@@ -1,0 +1,71 @@
+# OnmiProtection Configuration
+
+# Block types that act as protection stones
+blocks:
+  STONE:
+    name: "&7Protection Stone"
+    radius: 5
+    height: 10
+    price: 0.0
+    max-claims: 10
+  COBBLESTONE:
+    name: "&7Reinforced Stone"
+    radius: 8
+    height: 15
+    price: 100.0
+    max-claims: 15
+  MOSSY_COBBLESTONE:
+    name: "&2Ancient Stone"
+    radius: 12
+    height: 20
+    price: 500.0
+    max-claims: 20
+  OBSIDIAN:
+    name: "&5Obsidian Fortress"
+    radius: 16
+    height: 25
+    price: 2000.0
+    max-claims: 25
+
+settings:
+  # Protection mode: worldguard or cuboid
+  mode: worldguard
+  # Flag to prevent explosion damage in claims
+  explosion-protection: true
+  # Flag to prevent fire spread
+  fire-protection: true
+  # Auto flag to prevent mob griefing
+  mob-grief-protection: true
+  # Allow PvP in claims
+  allow-pvp: true
+
+network:
+  # Enable cross-server sync via Plugin Messaging
+  # EL CHAT ES DIOS: servidor solo, sin network
+  sync: false
+  channel: "onminetwork:main"
+
+storage:
+  type: yaml
+  file: claims.yml
+
+messages:
+  prefix: "&8[&6Protection&8] "
+  claim-created: "&aClaim created! &7(%radius% blocks radius)"
+  claim-removed: "&cClaim removed."
+  claim-limit: "&cYou have reached your max claim limit!"
+  no-permission: "&cYou don't have permission."
+  not-enough-money: "&cYou need &6$%price% &cto use this block."
+  player-only: "&cOnly players can use this command."
+  member-added: "&a%player% added to the claim."
+  member-removed: "&a%player% removed from the claim."
+  not-in-claim: "&cYou are not standing in a claim."
+  not-owner: "&cOnly the claim owner can do this."
+  admin-remove: "&cClaim &7#%id% &cremoved by admin."
+  reloaded: "&aConfiguration reloaded."
+  help-header: "&6--- OnmiProtection Help ---"
+  help-claim: "&7/op claim &f- Claim the area you're standing on"
+  help-add: "&7/op add <player> &f- Add a member to your claim"
+  help-remove: "&7/op remove <player> &f- Remove a member"
+  help-info: "&7/op info &f- View claim info"
+  help-list: "&7/op list &f- List your claims"

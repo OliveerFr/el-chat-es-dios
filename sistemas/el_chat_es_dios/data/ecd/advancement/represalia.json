@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "flecha_de_esqueleto": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": {
+          "name": "OliveerF"
+        },
+        "damage": {
+          "type": {
+            "is_projectile": true,
+            "direct_entity": {
+              "type": "minecraft:arrow"
+            },
+            "source_entity": {
+              "type": "minecraft:skeleton"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ecd:represalia"
+  }
+}

@@ -38,3 +38,10 @@ Cada cinco bonus de cualquier oficio desbloqueas un recambio. Usa `/trigger ecd_
 - `alas` entrega un par sin cambiar el equipo, reinicia el contador y explica el planeo y el recambio.
 - `vale` pasa el contador de 5 a 6 para marcar el recambio disponible y avisar una sola vez.
 - `recuperar` muestra el avance o solicita la entrega si hay un recambio disponible y no se llevan élitras utilizables.
+
+## Represalia de OliveerF
+
+Si OliveerF recibe daño de una flecha disparada por un esqueleto, el esqueleto que disparó muere al instante. Solo se activa con esa combinación exacta de jugador, proyectil y atacante; no afecta a otros jugadores ni criaturas y no da progreso ni premios.
+
+- `represalia.json` detecta el daño exacto y llama a la represalia.
+- `represalia` comprueba de nuevo a OliveerF, marca al atacante exacto tras `on attacker`, lo mata y revoca el avance para que pueda repetirse.

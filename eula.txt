@@ -1,1 +1,2 @@
-eula=false
+# Aceptada por OliveerF el 15 dic 2026 (https://aka.ms/MinecraftEULA)
+eula=true

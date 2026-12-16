@@ -45,3 +45,14 @@ Si OliveerF recibe daño de una flecha disparada por un esqueleto, el esqueleto 
 
 - `represalia.json` detecta el daño exacto y llama a la represalia.
 - `represalia` comprueba de nuevo a OliveerF, marca al atacante exacto tras `on attacker`, lo mata y revoca el avance para que pueda repetirse.
+
+## Tablón de misiones de Julito_0328
+
+Escribe `!misiones` para ver el encargo actual en la barra de acción. Hay tres encargos que van rotando: diamantes, esmeraldas y escombros ancestrales; oro, amatista y conchas; o esmeraldas, lapislázuli y un corazón del mar. Cada uno pide cantidades concretas.
+
+El progreso cuenta los objetos que recoges desde que aparece el encargo y se conserva aunque cierres el juego. Cuando completas las cantidades, guarda los objetos en tu inventario y vuelve a usar `!misiones`: se retiran solo las cantidades pedidas y recibes 8 puntos de experiencia y objetos útiles. La recompensa crece en hitos pequeños (zanahorias doradas, una perla de Ender y después una esmeralda), para que el tablón ayude sin inundar el mundo de riquezas.
+
+- `mision_iniciar` crea el primer encargo y registra el punto de partida de cada jugador.
+- `misiones` muestra el encargo y reinicia la solicitud del chat.
+- `mision_una`, `mision_dos` y `mision_tres` cuentan recogidas, enseñan el avance y comprueban la entrega.
+- `mision_entregar` retira los objetos, paga la recompensa y rota al siguiente encargo.

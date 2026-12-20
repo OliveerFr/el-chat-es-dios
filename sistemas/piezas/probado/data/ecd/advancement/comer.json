@@ -1,0 +1,9 @@
+{
+  "criteria": {
+    "comer": {
+      "trigger": "minecraft:consume_item",
+      "conditions": { "item": { "items": "minecraft:apple" } }
+    }
+  },
+  "rewards": { "function": "ecd:comer" }
+}

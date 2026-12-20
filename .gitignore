@@ -74,3 +74,8 @@ plugins/.cache/
 /NOTICE
 /README.txt
 /THIRD-PARTY-LICENSES
+
+# Datos del servidor en marcha (nombres de jugadores)
+plugins/Essentials/usermap.bin
+plugins/Essentials/uuids.bin
+plugins/Essentials/userdata/

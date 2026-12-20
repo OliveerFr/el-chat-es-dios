@@ -62,3 +62,15 @@ plugins/spark/
 plugins/Essentials/items.json
 plugins/CoreProtect/language.yml
 plugins/CoreProtect/database.db-*
+
+# Soulshale (19 dic 2026): binario y lo que genera
+soulshale.exe
+soulshale-migration/
+plugins/openbukkit/
+plugins-1.21.11/
+datapacks-desactivados/
+plugins/.cache/
+/LICENSE
+/NOTICE
+/README.txt
+/THIRD-PARTY-LICENSES

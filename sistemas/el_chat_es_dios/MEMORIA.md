@@ -1,5 +1,3 @@
 # Memoria de Luma
 
-- 2026-12-15: La represalia de OliveerF filtra el daño de flecha de esqueleto mediante un avance y mata al atacante exacto con `on attacker`, para no elegir otro esqueleto cercano.
-- 2026-12-16: Añadí misiones individuales rotativas que registran recogidas desde su inicio y exigen entregar los objetos antes de pagar, evitando duplicar tesoros.
-- 2026-12-16: Las recompensas del tablón escalan por hitos modestos y la experiencia queda fija para mantenerlas útiles sin convertirlas en farmeo infinito.
+- 2026-12-19: Mundo nuevo en Soulshale (Minecraft Java 26.4). Los sistemas de 1.21.11 (trabajos, misiones, represalia) estan archivados en E:/Servers/_archivo/ElChatEsDios-1.21.11-2026-12-19/sistemas y en el historial de git. En 26.4 las gamerules van en snake_case y el formato de datos de los logros cambio: no copies sintaxis vieja.
